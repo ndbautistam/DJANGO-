@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle Usuario</title>
+</head>
+<body>
+    <h1>Detalle del Usuario</h1>
+    <p><strong>Nombre:</strong> {{ usuario.nombre }}</p>
+    <p><strong>Apellido:</strong> {{ usuario.apellido }}</p>
+    <p><strong>Correo Personal:</strong> {{ usuario.correo_personal }}</p>
+    <p><strong>Teléfono:</strong> {{ usuario.telefono }}</p>
+    <p><strong>Dirección:</strong> {{ usuario.direccion }}</p>
+    <p><strong>Estado:</strong> {{ usuario.estado|yesno:"Activo,Inactivo" }}</p>
+
+    <p><a href="{% url 'lista_usuarios' %}">Volver a Lista de Usuarios</a></p>
+    
+</body>
+</html>
